@@ -1,0 +1,11 @@
+{
+  "appId": "com.duzceyolda.app",
+  "appName": "Düzce Yolda",
+  "webDir": "dist-android",
+  "backgroundColor": "#0B5D4E",
+  "android": { "minWebViewVersion": 111 },
+  "plugins": {
+    "SystemBars": { "insetsHandling": "native", "initialViewportFitValueHint": "cover" },
+    "LocalNotifications": { "smallIcon": "ic_stat_bus", "iconColor": "#0B5D4E" }
+  }
+}

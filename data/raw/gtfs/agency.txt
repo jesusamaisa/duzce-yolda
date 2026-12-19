@@ -1,0 +1,3 @@
+agency_id,agency_name,agency_url,agency_timezone
+2,DÜZCE BELEDİYESİ,https://www.kentkart.com/,Europe/Istanbul
+3,DÜZCE ULAŞIM AŞ,https://www.kentkart.com/,Europe/Istanbul

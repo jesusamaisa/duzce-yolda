@@ -1,0 +1,89 @@
+{
+  "tarih": "2026-12-18T18:49:52.201Z",
+  "makine": {
+    "islemci": "13th Gen Intel(R) Core(TM) i5-13500H",
+    "cekirdek": 16,
+    "bellekGB": 32,
+    "isletimSistemi": "win32 10.0.26300",
+    "node": "v22.15.0"
+  },
+  "birim": "ms",
+  "sonuc": {
+    "agKurma": {
+      "n": 30,
+      "ort": 4.754,
+      "ortanca": 4.076,
+      "p95": 11.069,
+      "min": 1.983,
+      "max": 17.144
+    },
+    "aramaDizini": {
+      "n": 30,
+      "ort": 8.67,
+      "ortanca": 8.072,
+      "p95": 14.378,
+      "min": 6.019,
+      "max": 20.514
+    },
+    "yolTarifi": {
+      "n": 2000,
+      "ort": 9.746,
+      "ortanca": 10.113,
+      "p95": 14.76,
+      "min": 1.788,
+      "max": 43.751
+    },
+    "arama": {
+      "n": 2000,
+      "ort": 1.75,
+      "ortanca": 1.628,
+      "p95": 2.377,
+      "min": 1.383,
+      "max": 10.334
+    },
+    "durakVarislari": {
+      "n": 5000,
+      "ort": 0.005,
+      "ortanca": 0.003,
+      "p95": 0.015,
+      "min": 0.001,
+      "max": 0.533
+    },
+    "tumOtobuslerinYeri": {
+      "n": 2000,
+      "ort": 0.199,
+      "ortanca": 0.173,
+      "p95": 0.331,
+      "min": 0.149,
+      "max": 4.054
+    }
+  },
+  "yolTarifiSonucu": {
+    "bulunan": 1991,
+    "bulunamayan": 9,
+    "aktarmasiz": 961,
+    "birAktarma": 929,
+    "ikiAktarma": 101
+  },
+  "veri": {
+    "hat": 49,
+    "yon": 98,
+    "durak": 1228,
+    "yer": 2612,
+    "haftaIciSefer": 2511,
+    "cumartesiSefer": 2011,
+    "pazarSefer": 1699,
+    "tarifeSonu": "2026-12-31",
+    "haftaIciYoldakiOtobus": {
+      "6:00": 0,
+      "8:00": 149,
+      "10:00": 138,
+      "12:00": 141,
+      "14:00": 142,
+      "16:00": 143,
+      "18:00": 157,
+      "20:00": 127,
+      "22:00": 65
+    }
+  }
+}

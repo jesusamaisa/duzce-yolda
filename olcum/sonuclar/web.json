@@ -1,0 +1,715 @@
+{
+  "tarih": "2026-12-18T20:03:22.090Z",
+  "makine": {
+    "islemci": "13th Gen Intel(R) Core(TM) i5-13500H",
+    "cekirdek": 16,
+    "bellekGB": 32,
+    "isletimSistemi": "win32 10.0.26300",
+    "node": "v22.15.0"
+  },
+  "tarayici": "Chrome/159.0.8154.59",
+  "tekrar": 10,
+  "birim": "ms",
+  "profiller": {
+    "bilgisayar": {
+      "vp": {
+        "width": 1366,
+        "height": 768
+      },
+      "cpu": 1
+    },
+    "telefon_4G": {
+      "vp": {
+        "width": 412,
+        "height": 915,
+        "deviceScaleFactor": 2.625,
+        "isMobile": true,
+        "hasTouch": true
+      },
+      "cpu": 4,
+      "ag": {
+        "latency": 60,
+        "downloadThroughput": 1125000,
+        "uploadThroughput": 375000
+      }
+    },
+    "telefon_yavas4G": {
+      "vp": {
+        "width": 412,
+        "height": 915,
+        "deviceScaleFactor": 2.625,
+        "isMobile": true,
+        "hasTouch": true
+      },
+      "cpu": 4,
+      "ag": {
+        "latency": 150,
+        "downloadThroughput": 200000,
+        "uploadThroughput": 93750
+      }
+    }
+  },
+  "boyut": {
+    "assets/index.js": {
+      "ham": 292773,
+      "gzip": 92767,
+      "brotli": 80451
+    },
+    "assets/index.css": {
+      "ham": 21978,
+      "gzip": 5753,
+      "brotli": 5146
+    },
+    "assets/maplibre-gl-worker.js": {
+      "ham": 523149,
+      "gzip": 151286,
+      "brotli": 124654
+    },
+    "assets/MapView.js": {
+      "ham": 1105364,
+      "gzip": 302661,
+      "brotli": 247862
+    },
+    "assets/MapView.css": {
+      "ham": 71243,
+      "gzip": 10123,
+      "brotli": 8185
+    },
+    "assets/overpass-cyrillic-ext-wght-normal.woff2": {
+      "ham": 16708,
+      "gzip": 16736,
+      "brotli": 16707
+    },
+    "assets/overpass-cyrillic-wght-normal.woff2": {
+      "ham": 27448,
+      "gzip": 27476,
+      "brotli": 27448
+    },
+    "assets/overpass-latin-ext-wght-normal.woff2": {
+      "ham": 46080,
+      "gzip": 46113,
+      "brotli": 46084
+    },
+    "assets/overpass-latin-wght-normal.woff2": {
+      "ham": 39380,
+      "gzip": 39413,
+      "brotli": 39384
+    },
+    "assets/overpass-vietnamese-wght-normal.woff2": {
+      "ham": 8480,
+      "gzip": 8503,
+      "brotli": 8484
+    },
+    "data/network.json": {
+      "ham": 257611,
+      "gzip": 120257,
+      "brotli": 90593
+    },
+    "data/places.json": {
+      "ham": 152785,
+      "gzip": 36178,
+      "brotli": 26761
+    },
+    "icon-192.png": {
+      "ham": 7863,
+      "gzip": 7647,
+      "brotli": 7623
+    },
+    "icon-512.png": {
+      "ham": 22336,
+      "gzip": 20778,
+      "brotli": 20729
+    },
+    "icon.svg": {
+      "ham": 419,
+      "gzip": 257,
+      "brotli": 231
+    },
+    "index.html": {
+      "ham": 1148,
+      "gzip": 643,
+      "brotli": 502
+    },
+    "manifest.webmanifest": {
+      "ham": 422,
+      "gzip": 259,
+      "brotli": 223
+    },
+    "registerSW.js": {
+      "ham": 136,
+      "gzip": 126,
+      "brotli": 90
+    },
+    "sw.js": {
+      "ham": 2331,
+      "gzip": 1139,
+      "brotli": 999
+    },
+    "workbox.js": {
+      "ham": 21669,
+      "gzip": 7391,
+      "brotli": 6696
+    }
+  },
+  "ilkAcilistaInenVeri": {
+    "bilgisayar": {
+      "uygulamaKB": 641,
+      "haritaKB": 299
+    },
+    "telefon_4G": {
+      "uygulamaKB": 641,
+      "haritaKB": 268
+    }
+  },
+  "acilis": {
+    "bilgisayar": {
+      "ilk": {
+        "fcp": {
+          "n": 10,
+          "ort": 122,
+          "ortanca": 128,
+          "p95": 140,
+          "min": 96,
+          "max": 140
+        },
+        "lcp": {
+          "n": 10,
+          "ort": 213,
+          "ortanca": 216,
+          "p95": 236,
+          "min": 168,
+          "max": 236
+        },
+        "arayuz": {
+          "n": 10,
+          "ort": 170,
+          "ortanca": 173,
+          "p95": 192,
+          "min": 134,
+          "max": 192
+        },
+        "otobus": {
+          "n": 10,
+          "ort": 918,
+          "ortanca": 914,
+          "p95": 1009,
+          "min": 858,
+          "max": 1009
+        },
+        "uzun": {
+          "n": 10,
+          "ort": 5,
+          "ortanca": 1,
+          "p95": 34,
+          "min": 0,
+          "max": 34
+        },
+        "bellekMB": {
+          "n": 10,
+          "ort": 21.8,
+          "ortanca": 21.8,
+          "p95": 24.1,
+          "min": 18.8,
+          "max": 24.1
+        }
+      },
+      "tekrar": {
+        "fcp": {
+          "n": 10,
+          "ort": 62,
+          "ortanca": 64,
+          "p95": 72,
+          "min": 52,
+          "max": 72
+        },
+        "lcp": {
+          "n": 10,
+          "ort": 122,
+          "ortanca": 124,
+          "p95": 132,
+          "min": 108,
+          "max": 132
+        },
+        "arayuz": {
+          "n": 10,
+          "ort": 100,
+          "ortanca": 102,
+          "p95": 112,
+          "min": 82,
+          "max": 112
+        },
+        "otobus": {
+          "n": 10,
+          "ort": 480,
+          "ortanca": 480,
+          "p95": 502,
+          "min": 460,
+          "max": 502
+        },
+        "uzun": {
+          "n": 10,
+          "ort": 0,
+          "ortanca": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0
+        },
+        "bellekMB": {
+          "n": 10,
+          "ort": 34.1,
+          "ortanca": 35.1,
+          "p95": 37.3,
+          "min": 28.3,
+          "max": 37.3
+        }
+      }
+    },
+    "telefon_4G": {
+      "ilk": {
+        "fcp": {
+          "n": 10,
+          "ort": 557,
+          "ortanca": 556,
+          "p95": 696,
+          "min": 476,
+          "max": 696
+        },
+        "lcp": {
+          "n": 10,
+          "ort": 994,
+          "ortanca": 1028,
+          "p95": 1108,
+          "min": 856,
+          "max": 1108
+        },
+        "arayuz": {
+          "n": 10,
+          "ort": 866,
+          "ortanca": 886,
+          "p95": 953,
+          "min": 758,
+          "max": 953
+        },
+        "otobus": {
+          "n": 10,
+          "ort": 2059,
+          "ortanca": 2044,
+          "p95": 2517,
+          "min": 1762,
+          "max": 2517
+        },
+        "uzun": {
+          "n": 10,
+          "ort": 669,
+          "ortanca": 638,
+          "p95": 1259,
+          "min": 299,
+          "max": 1259
+        },
+        "bellekMB": {
+          "n": 10,
+          "ort": 20,
+          "ortanca": 20.2,
+          "p95": 22,
+          "min": 18.2,
+          "max": 22
+        }
+      },
+      "tekrar": {
+        "fcp": {
+          "n": 10,
+          "ort": 192,
+          "ortanca": 196,
+          "p95": 224,
+          "min": 132,
+          "max": 224
+        },
+        "lcp": {
+          "n": 10,
+          "ort": 526,
+          "ortanca": 532,
+          "p95": 684,
+          "min": 376,
+          "max": 684
+        },
+        "arayuz": {
+          "n": 10,
+          "ort": 421,
+          "ortanca": 417,
+          "p95": 528,
+          "min": 311,
+          "max": 528
+        },
+        "otobus": {
+          "n": 10,
+          "ort": 1226,
+          "ortanca": 1279,
+          "p95": 1337,
+          "min": 985,
+          "max": 1337
+        },
+        "uzun": {
+          "n": 10,
+          "ort": 435,
+          "ortanca": 494,
+          "p95": 621,
+          "min": 192,
+          "max": 621
+        },
+        "bellekMB": {
+          "n": 10,
+          "ort": 25.9,
+          "ortanca": 25.2,
+          "p95": 32.1,
+          "min": 22.1,
+          "max": 32.1
+        }
+      }
+    },
+    "telefon_yavas4G": {
+      "ilk": {
+        "fcp": {
+          "n": 10,
+          "ort": 1418,
+          "ortanca": 1388,
+          "p95": 1808,
+          "min": 1168,
+          "max": 1808
+        },
+        "lcp": {
+          "n": 10,
+          "ort": 2838,
+          "ortanca": 2828,
+          "p95": 3600,
+          "min": 2376,
+          "max": 3600
+        },
+        "arayuz": {
+          "n": 10,
+          "ort": 2605,
+          "ortanca": 2595,
+          "p95": 3127,
+          "min": 2289,
+          "max": 3127
+        },
+        "otobus": {
+          "n": 10,
+          "ort": 4752,
+          "ortanca": 4979,
+          "p95": 5806,
+          "min": 3437,
+          "max": 5806
+        },
+        "uzun": {
+          "n": 10,
+          "ort": 2054,
+          "ortanca": 2277,
+          "p95": 2859,
+          "min": 762,
+          "max": 2859
+        },
+        "bellekMB": {
+          "n": 10,
+          "ort": 18,
+          "ortanca": 18.1,
+          "p95": 19.8,
+          "min": 17.4,
+          "max": 19.8
+        }
+      },
+      "tekrar": {
+        "fcp": {
+          "n": 10,
+          "ort": 291,
+          "ortanca": 304,
+          "p95": 400,
+          "min": 156,
+          "max": 400
+        },
+        "lcp": {
+          "n": 10,
+          "ort": 822,
+          "ortanca": 888,
+          "p95": 1084,
+          "min": 428,
+          "max": 1084
+        },
+        "arayuz": {
+          "n": 10,
+          "ort": 620,
+          "ortanca": 680,
+          "p95": 761,
+          "min": 338,
+          "max": 761
+        },
+        "otobus": {
+          "n": 10,
+          "ort": 1917,
+          "ortanca": 1987,
+          "p95": 2722,
+          "min": 942,
+          "max": 2722
+        },
+        "uzun": {
+          "n": 10,
+          "ort": 1027,
+          "ortanca": 1129,
+          "p95": 1967,
+          "min": 177,
+          "max": 1967
+        },
+        "bellekMB": {
+          "n": 10,
+          "ort": 25.3,
+          "ortanca": 24.8,
+          "p95": 28.4,
+          "min": 22,
+          "max": 28.4
+        }
+      }
+    }
+  },
+  "gecis": {
+    "bilgisayar": {
+      "Ana sayfa": {
+        "n": 20,
+        "ort": 24.7,
+        "ortanca": 25.2,
+        "p95": 37.3,
+        "min": 10.3,
+        "max": 37.3
+      },
+      "Duraklar": {
+        "n": 20,
+        "ort": 23.7,
+        "ortanca": 21.7,
+        "p95": 51.4,
+        "min": 15.4,
+        "max": 51.4
+      },
+      "Durak 10591": {
+        "n": 20,
+        "ort": 482.4,
+        "ortanca": 14.9,
+        "p95": 9324.2,
+        "min": 9.8,
+        "max": 9324.2
+      },
+      "Hatlar": {
+        "n": 20,
+        "ort": 24.4,
+        "ortanca": 23.9,
+        "p95": 50.9,
+        "min": 16.8,
+        "max": 50.9
+      },
+      "Hat 7": {
+        "n": 20,
+        "ort": 22.9,
+        "ortanca": 21.4,
+        "p95": 37.7,
+        "min": 17.1,
+        "max": 37.7
+      },
+      "Yol tarifi sonucu": {
+        "n": 20,
+        "ort": 46.3,
+        "ortanca": 41.9,
+        "p95": 157.7,
+        "min": 30.9,
+        "max": 157.7
+      },
+      "Favoriler": {
+        "n": 20,
+        "ort": 9.3,
+        "ortanca": 8.6,
+        "p95": 19.5,
+        "min": 6.2,
+        "max": 19.5
+      },
+      "Kentkart": {
+        "n": 20,
+        "ort": 15.1,
+        "ortanca": 12.7,
+        "p95": 42,
+        "min": 8.7,
+        "max": 42
+      },
+      "Dolum noktaları": {
+        "n": 20,
+        "ort": 19.5,
+        "ortanca": 19.4,
+        "p95": 29.4,
+        "min": 11.8,
+        "max": 29.4
+      },
+      "Menü": {
+        "n": 20,
+        "ort": 12.2,
+        "ortanca": 10.5,
+        "p95": 32.9,
+        "min": 8.3,
+        "max": 32.9
+      }
+    },
+    "telefon_4G": {
+      "Ana sayfa": {
+        "n": 20,
+        "ort": 138.2,
+        "ortanca": 160,
+        "p95": 180.8,
+        "min": 55.1,
+        "max": 180.8
+      },
+      "Duraklar": {
+        "n": 20,
+        "ort": 220.4,
+        "ortanca": 200.1,
+        "p95": 387.4,
+        "min": 108.8,
+        "max": 387.4
+      },
+      "Durak 10591": {
+        "n": 20,
+        "ort": 142.8,
+        "ortanca": 127,
+        "p95": 290.9,
+        "min": 38.4,
+        "max": 290.9
+      },
+      "Hatlar": {
+        "n": 20,
+        "ort": 185.4,
+        "ortanca": 194.8,
+        "p95": 288.7,
+        "min": 73,
+        "max": 288.7
+      },
+      "Hat 7": {
+        "n": 20,
+        "ort": 165.2,
+        "ortanca": 161.4,
+        "p95": 264.5,
+        "min": 65.5,
+        "max": 264.5
+      },
+      "Yol tarifi sonucu": {
+        "n": 20,
+        "ort": 330.5,
+        "ortanca": 323.1,
+        "p95": 750.1,
+        "min": 95.1,
+        "max": 750.1
+      },
+      "Favoriler": {
+        "n": 20,
+        "ort": 97.7,
+        "ortanca": 108.4,
+        "p95": 155.8,
+        "min": 22,
+        "max": 155.8
+      },
+      "Kentkart": {
+        "n": 20,
+        "ort": 45.8,
+        "ortanca": 49.2,
+        "p95": 86.5,
+        "min": 6.5,
+        "max": 86.5
+      },
+      "Dolum noktaları": {
+        "n": 20,
+        "ort": 143.2,
+        "ortanca": 138.4,
+        "p95": 230.8,
+        "min": 78.7,
+        "max": 230.8
+      },
+      "Menü": {
+        "n": 20,
+        "ort": 104.3,
+        "ortanca": 113.5,
+        "p95": 137.8,
+        "min": 43.3,
+        "max": 137.8
+      }
+    }
+  },
+  "akicilik": {
+    "bilgisayar": {
+      "Ana sayfa, bütün otobüsler": {
+        "otobus": 43,
+        "kareSaniye": 140,
+        "p95KareMs": 8,
+        "enUzunKareMs": 32.5
+      },
+      "Hat 7": {
+        "otobus": 5,
+        "kareSaniye": 142,
+        "p95KareMs": 7.4,
+        "enUzunKareMs": 14
+      },
+      "ekranKarti": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x0000A7A0) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "telefon_4G": {
+      "Ana sayfa, bütün otobüsler": {
+        "otobus": 38,
+        "kareSaniye": 130,
+        "p95KareMs": 13.7,
+        "enUzunKareMs": 45.3
+      },
+      "Hat 7": {
+        "otobus": 5,
+        "kareSaniye": 139,
+        "p95KareMs": 11,
+        "enUzunKareMs": 16.6
+      },
+      "ekranKarti": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x0000A7A0) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    }
+  },
+  "lighthouse": {
+    "telefon": {
+      "puan": {
+        "performance": 60,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "first-contentful-paint": 1569.936,
+      "largest-contentful-paint": 4359.903,
+      "total-blocking-time": 1228,
+      "cumulative-layout-shift": 0,
+      "speed-index": 2338.285,
+      "kalanlar": [
+        "largest-contentful-paint",
+        "total-blocking-time",
+        "max-potential-fid",
+        "interactive",
+        "valid-source-maps",
+        "forced-reflow-insight",
+        "network-dependency-tree-insight"
+      ],
+      "lighthouse": "12.8.2"
+    },
+    "bilgisayar": {
+      "puan": {
+        "performance": 99,
+        "accessibility": 95,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "first-contentful-paint": 382.136,
+      "largest-contentful-paint": 925.205,
+      "total-blocking-time": 41,
+      "cumulative-layout-shift": 0,
+      "speed-index": 920.024,
+      "kalanlar": [
+        "valid-source-maps",
+        "color-contrast",
+        "forced-reflow-insight",
+        "network-dependency-tree-insight"
+      ],
+      "lighthouse": "12.8.2"
+    }
+  }
+}

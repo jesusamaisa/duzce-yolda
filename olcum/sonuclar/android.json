@@ -1,0 +1,189 @@
+{
+  "tarih": "2026-12-18T19:50:44.775Z",
+  "makine": {
+    "islemci": "13th Gen Intel(R) Core(TM) i5-13500H",
+    "cekirdek": 16,
+    "bellekGB": 32,
+    "isletimSistemi": "win32 10.0.26300",
+    "node": "v22.15.0"
+  },
+  "cihaz": {
+    "model": "sdk_gphone64_x86_64",
+    "android": "16",
+    "api": 36,
+    "abi": "x86_64",
+    "emulator": true,
+    "ekran": "1080x2400",
+    "webview": "133.0.6943.137"
+  },
+  "surum": {
+    "versionName": "0.3.0",
+    "versionCode": 300,
+    "minSdk": 24,
+    "targetSdk": 36
+  },
+  "boyut": {
+    "apkKB": 1737
+  },
+  "birim": "ms",
+  "acilis": {
+    "soguk": {
+      "n": 15,
+      "ort": 851,
+      "ortanca": 858,
+      "p95": 931,
+      "min": 742,
+      "max": 931
+    },
+    "arkaPlandanDonus": {
+      "n": 14,
+      "ort": 186,
+      "ortanca": 188,
+      "p95": 232,
+      "min": 120,
+      "max": 232
+    }
+  },
+  "sayfa": {
+    "fcp": {
+      "n": 15,
+      "ort": 140,
+      "ortanca": 140,
+      "p95": 212,
+      "min": 96,
+      "max": 212
+    },
+    "arayuz": {
+      "n": 15,
+      "ort": 184,
+      "ortanca": 185,
+      "p95": 262,
+      "min": 145,
+      "max": 262
+    },
+    "otobus": {
+      "n": 15,
+      "ort": 746,
+      "ortanca": 752,
+      "p95": 847,
+      "min": 671,
+      "max": 847
+    }
+  },
+  "gecis": {
+    "Ana sayfa": {
+      "n": 20,
+      "ort": 114.2,
+      "ortanca": 132.1,
+      "p95": 145.9,
+      "min": 51.3,
+      "max": 145.9
+    },
+    "Duraklar": {
+      "n": 20,
+      "ort": 116.2,
+      "ortanca": 75.6,
+      "p95": 375.4,
+      "min": 44.1,
+      "max": 375.4
+    },
+    "Durak 10591": {
+      "n": 20,
+      "ort": 122.5,
+      "ortanca": 121.7,
+      "p95": 262.6,
+      "min": 30.6,
+      "max": 262.6
+    },
+    "Hatlar": {
+      "n": 20,
+      "ort": 97.8,
+      "ortanca": 77.2,
+      "p95": 305.2,
+      "min": 57.5,
+      "max": 305.2
+    },
+    "Hat 7": {
+      "n": 20,
+      "ort": 110.4,
+      "ortanca": 112,
+      "p95": 157.2,
+      "min": 53.1,
+      "max": 157.2
+    },
+    "Yol tarifi sonucu": {
+      "n": 20,
+      "ort": 104.6,
+      "ortanca": 91.1,
+      "p95": 198.5,
+      "min": 48.1,
+      "max": 198.5
+    },
+    "Favoriler": {
+      "n": 20,
+      "ort": 59.3,
+      "ortanca": 40.1,
+      "p95": 216.4,
+      "min": 22.9,
+      "max": 216.4
+    },
+    "Kentkart": {
+      "n": 20,
+      "ort": 25.3,
+      "ortanca": 23.4,
+      "p95": 41.7,
+      "min": 13.7,
+      "max": 41.7
+    },
+    "Dolum noktaları": {
+      "n": 20,
+      "ort": 116.8,
+      "ortanca": 125,
+      "p95": 153.5,
+      "min": 44.3,
+      "max": 153.5
+    },
+    "Menü": {
+      "n": 20,
+      "ort": 49.8,
+      "ortanca": 47.4,
+      "p95": 101.7,
+      "min": 22.5,
+      "max": 101.7
+    }
+  },
+  "akicilik": {
+    "Ana sayfa, bütün otobüsler": {
+      "kosu": 5,
+      "otobus": 48,
+      "kareSaniye": 59,
+      "p95KareMs": 26.5,
+      "enUzunKareMs": 50.7
+    },
+    "Hat 7": {
+      "kosu": 5,
+      "otobus": 5,
+      "kareSaniye": 58,
+      "p95KareMs": 29.3,
+      "enUzunKareMs": 60.8
+    }
+  },
+  "sizinti": {
+    "0 geçiş": {
+      "jsMB": 17.4,
+      "domDugumu": 470
+    },
+    "300 geçiş": {
+      "jsMB": 17.4,
+      "domDugumu": 476
+    }
+  },
+  "bellek": {
+    "uygulamaMB": 84,
+    "sayfaSureciMB": 166
+  },
+  "islemci": {
+    "uygulamaSureciYuzde": 27,
+    "not": "tek çekirdeğin yüzdesi"
+  }
+}
