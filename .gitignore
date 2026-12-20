@@ -3,7 +3,6 @@ dist/
 dist-android/
 .DS_Store
 *.log
-
 *.jks
 *.keystore
 keystore.properties
